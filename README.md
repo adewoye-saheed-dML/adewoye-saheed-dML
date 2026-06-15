@@ -1,6 +1,6 @@
 # Hi, I'm Saheed Damilola Adewoye
 
-Sustainability Data Analyst • Huawei-Certified ICT Professional • Mentor Lead @ Insights Data Academy 
+BE Developer• Sustainability Data Analyst • Huawei-Certified ICT Professional • Mentor Lead @ Insights Data Academy 
 
 <p align="left">
   <a href="https://www.linkedin.com/in/adewoye-saheed-dml/" target="_blank">
