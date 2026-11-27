@@ -80,9 +80,9 @@ I build backend services and data systems in Python. My experience covers REST A
 
 | Project | What it does | Stack | Links |
 |---|---|---|---|
-| **IqraLMS** | Learning platform for a Quran and Arabic academy: capacity-aware class routing, rubric-based assessments, pricing exceptions, embedded video classes | Django, DRF, Jitsi Meet | [Live](https://iqralms.onrender.com) · [Frontend](REPO_LINK) |
-| **ArtisanOS** | Multi-tenant workspace software and neighborhood marketplace for 17 artisan trades across Nigeria. Versioned customer measurements, Paystack escrow, and local search across 176,846 polling units | Django, DRF, PostgreSQL 16, Next.js, TypeScript, Tailwind, TanStack Query | [Repo](REPO_LINK) |
-| **ScopeOps** | Carbon accounting platform for tracking and reporting emissions | Python, PostgreSQL | [Repo](REPO_LINK) |
+| **IqraLMS** | Learning platform for a Quran and Arabic academy: capacity-aware class routing, rubric-based assessments, pricing exceptions, embedded video classes | Django, DRF, Jitsi Meet | [Live](https://iqralms-web-staging.onrender.com/) |
+| **ArtisanOS** | Multi-tenant workspace software and neighborhood marketplace for 17 artisan trades across Nigeria. Versioned customer measurements, Paystack escrow, and local search across 176,846 polling units | Django, DRF, PostgreSQL 16, Next.js, TypeScript, Tailwind, TanStack Query | [Live](https://artisanos-web-stage.onrender.com/) |
+| **ScopeOps** | Carbon accounting platform for tracking and reporting emissions | Python, PostgreSQL | [Repo](https://github.com/adewoye-saheed-dML/scopeops) |
 | **Distributed Notification System** | Multi-service notification pipeline built during HNG | Docker, REST, message queue | [Repo](REPO_LINK) |
 | **Deen AI backend** | Backend services supporting an AI product | FastAPI / Django | [Repo](REPO_LINK) |
 
