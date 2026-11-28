@@ -5,7 +5,7 @@
 
 <p align="center">
   <a href="https://www.linkedin.com/in/adewoye-saheed-dml/"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-  <a href="https://adewoye-saheed-dml.github.io/adewoyesaheeddml.github.io/"><img src="https://img.shields.io/badge/Portfolio-252525?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"/></a>
+  <a href="https://saheedaiengineer.netlify.app"><img src="https://img.shields.io/badge/Portfolio-252525?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"/></a>
   <a href="https://medium.com/@adewoye-saheed-dML"><img src="https://img.shields.io/badge/Medium-12100E?style=for-the-badge&logo=medium&logoColor=white" alt="Medium"/></a>
   <a href="mailto:adewoyesaheed001@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
 </p>
@@ -157,4 +157,4 @@ Data Scientist, ALX · Data Analyst, DataCamp
 
 ## Contact
 
-📧 [adewoyesaheed001@gmail.com](mailto:adewoyesaheed001@gmail.com) · 💼 [LinkedIn](https://www.linkedin.com/in/adewoye-saheed-dml/) · 🌐 [Portfolio](https://adewoye-saheed-dml.github.io/adewoyesaheeddml.github.io/)
+📧 [adewoyesaheed001@gmail.com](mailto:adewoyesaheed001@gmail.com) · 💼 [LinkedIn](https://www.linkedin.com/in/adewoye-saheed-dml/) · 🌐 [Portfolio](https://saheedaiengineer.netlify.app)
